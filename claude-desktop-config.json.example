@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "hello-mcp": {
+      "command": "uv",
+      "args": ["run", "mcp_server.py"],
+      "cwd": "/path/to/hello-mcp"
+    }
+  }
+}
+

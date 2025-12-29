@@ -1,0 +1,16 @@
+version: '3.8'
+
+services:
+  mcp-server:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: hello-mcp:latest
+    container_name: hello-mcp
+    stdin_open: true
+    tty: true
+    # MCP servers communicate via stdio - must run in interactive mode
+    # Use 'podman-compose up' (not 'up -d') to keep it running
+    # Or use: podman run -it hello-mcp
+    command: uv run mcp_server.py
+
